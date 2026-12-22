@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escola Digital | Iniciar sessão</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { min-height: 100vh; background: #f1f5f9; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .container { width: 100%; max-width: 430px; background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 35px #00000012; }
+    .header { background: #123b68; color: white; text-align: center; padding: 35px 20px; }
+    .logo { width: 60px; height: 60px; background: white; color: #123b68; border-radius: 15px; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 30px; }
+    .header h1 { font-size: 26px; margin-bottom: 8px; }
+    .header p { font-size: 11px; letter-spacing: 1px; color: #dce9f7; }
+    .form { padding: 30px 25px; }
+    .form h2 { color: #123b68; font-size: 23px; margin-bottom: 9px; }
+    .description { color: #64748b; font-size: 13px; margin-bottom: 25px; line-height: 1.5; }
+    .field { margin-bottom: 18px; }
+    label { display: block; color: #334155; font-size: 13px; font-weight: bold; margin-bottom: 8px; }
+    input { width: 100%; padding: 14px; border: 1px solid #dbe2ea; border-radius: 9px; outline: none; font-size: 14px; }
+    input:focus { border-color: #1769aa; box-shadow: 0 0 0 3px #1769aa15; }
+    button { width: 100%; padding: 15px; border: none; border-radius: 9px; background: #1769aa; color: white; font-size: 15px; font-weight: bold; cursor: pointer; margin-top: 8px; }
+    button:hover { background: #12558c; }
+    .note { text-align: center; color: #64748b; font-size: 12px; margin-top: 20px; }
+    footer { background: #f8fafc; padding: 17px; text-align: center; color: #64748b; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">🎓</div>
+      <h1>Escola Digital</h1>
+      <p>GESTÃO INTELIGENTE. EDUCAÇÃO ORGANIZADA.</p>
+    </header>
+    <section class="form">
+      <h2>Bem-vindo à plataforma</h2>
+      <p class="description">Introduza os seus dados para aceder ao painel da sua escola.</p>
+      <form id="loginForm">
+        <div class="field">
+          <label for="school">Código da escola</label>
+          <input id="school" type="text" placeholder="Ex.: ESC-2027-0001" required>
+        </div>
+        <div class="field">
+          <label for="user">ID do utilizador</label>
+          <input id="user" type="text" placeholder="Introduza o seu ID" required>
+        </div>
+        <div class="field">
+          <label for="password">Palavra-passe</label>
+          <input id="password" type="password" placeholder="Introduza a sua palavra-passe" required>
+        </div>
+        <button type="submit">Iniciar sessão</button>
+      </form>
+      <p class="note">Acesso reservado aos utilizadores autorizados.</p>
+    </section>
+    <footer>ESCOLA DIGITAL © 2026</footer>
+  </main>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("A autenticação será ligada ao Supabase.");
+    });
+  </script>
+</body>
+</html>
